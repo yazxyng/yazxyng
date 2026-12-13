@@ -1,9 +1,9 @@
-## ★ Tech Stack
+## Tech Stack
 <p>
   <img src="https://skillicons.dev/icons?i=java,python,c,js,html,css,mysql"/>
 </p>
 
-## ★ Tools
+## Tools
 <p>
   <img src="https://skillicons.dev/icons?i=idea,vscode,figma,notion" />
 </p>
