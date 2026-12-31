@@ -11,6 +11,13 @@
   <img src="https://skillicons.dev/icons?i=idea,vscode,figma,notion,github" />
 </p>
 
-## ★ Stats
-![GitHub Stats](https://github-readme-stats-fast.vercel.app/api?username=yazxyng&show_icons=true) <br>
-![GitHub Stats](https://github-readme-stats-fast.vercel.app/api/streak?username=yazxyng)
+## ★ Git Animals
+
+<a href="https://www.gitanimals.org/en-US?utm_medium=image&utm_source=yazxyng&utm_content=line">
+  <img
+    src="https://render.gitanimals.org/lines/yazxyng?pet-id=926412001993906112"
+    width="400"
+    height="200"
+  />
+</a>
+  
